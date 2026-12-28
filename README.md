@@ -73,7 +73,7 @@ To rebuild the extracts, pass the two downloaded archives to `python prepare_dat
 ## 9. Roadmap
 
 - [x] Define the research question, load both sources and audit weekly coverage
-- [ ] Prepare employer IDs and job titles for analysis
+- [x] Prepare employer IDs and job titles for analysis
 - [ ] Classify sales titles with O*NET and a text rule
 - [ ] Build Job Posts and Sales Signal History
 - [ ] Define the Sales Signals score and confidence tiers

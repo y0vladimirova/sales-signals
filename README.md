@@ -74,7 +74,7 @@ To rebuild the extracts, pass the two downloaded archives to `python prepare_dat
 
 - [x] Define the research question, load both sources and audit weekly coverage
 - [x] Prepare employer IDs and job titles for analysis
-- [ ] Classify sales titles with O*NET and a text rule
+- [x] Classify sales titles with O*NET and a text rule
 - [ ] Build Job Posts and Sales Signal History
 - [ ] Define the Sales Signals score and confidence tiers
 - [ ] Visualise archive coverage and employer histories

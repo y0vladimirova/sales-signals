@@ -77,7 +77,7 @@ To rebuild the extracts, pass the two downloaded archives to `python prepare_dat
 - [x] Classify sales titles with O*NET and a text rule
 - [x] Build Job Posts and Sales Signal History
 - [x] Define the Sales Signals score and confidence tiers
-- [ ] Visualise archive coverage and employer histories
+- [x] Visualise archive coverage and employer histories
 - [ ] Test for a paired change in the share of sales ads
 - [ ] Check whether a stricter title definition changes the results
 - [ ] Export the tables and write the findings and limitations
